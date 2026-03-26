@@ -24,7 +24,7 @@ if (vai === 'Vai!') {
         // se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
         if (indiceTiro > 6 ) { 
             indiceTiro = indiceTiro % 6;
-            console.log(indiceTiro); // funziona!!!!!!!!
+            // SCOMMENTA PER CHECK console.log(indiceTiro); // funziona!!!!!!!!
         }
 
             const tiroSorte = dadoSei[indiceTiro]; //il tiro ha il valore che 
@@ -37,16 +37,19 @@ if (vai === 'Vai!') {
 const ok = prompt('Ora tocca a cpu!','Ok!') // comando per innescare la chain
 lancioCpu = false; // aggiungo valore booleano per uscire dal loop
 
+let indiceTiroDue = Math.floor(Math.random() * 10 )  // simulo un nuovo tiro con Math.random
+      
+
 if (ok === 'Ok!') { 
     do {// se l'utente ci da il comando, fai
         // ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
         // se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
-        if (indiceTiro > 6 ) { 
-            indiceTiro = indiceTiro % 6;
-            console.log(indiceTiro); // funziona!!!!!!!!
+        if (indiceTiroDue > 6 ) { 
+            indiceTiroDue = indiceTiroDue % 6;
+            // SCOMMENTA PER CHECK console.log(indiceTiroDue); // funziona!!!!!!!!
         }
 
-            const tiroSorte = dadoSei[indiceTiro]; //il tiro ha il valore che 
+            const tiroSorte = dadoSei[indiceTiroDue]; //il tiro ha il valore che 
             // si trova all'indiceTiro nellárray del dado
             console.log(`Il risultato è ${tiroSorte}!`)
             lancioCpu = true;
