@@ -24,3 +24,14 @@ javascript non fa nulla da solo, dobbiamo dirgli noi cosa vogliamo fare
 si ma noi cosa vogliamo fare?
 torniamo a scrivere in italiano
 proviamo ad immaginare le operazioni che vogliamo far svolgere al nostro programma così come lo faremmo "a mano"
+
+// lo registro in const
+/*
+        // genero messaggio `` il tuo punteggio e'
+// chiedo allútente di passare turno alla cpu e registro in variabile computer
+        // genero messaggio ``il punteggio di cpu e'
+    // SE punteggio player > punteggio cpu
+        // mostra messaggio hai vinto
+    // SE punteggio cpu > playr
+         // mostra messaggio game over
+    // ALTRIMENTI messaggio `` e un pareggio */
