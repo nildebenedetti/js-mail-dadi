@@ -10,9 +10,6 @@ Se dobbiamo confrontare qualcosa che "cosa" ci serve?*/
 const dadoSei = ['1', '2', '3', '4', '5', '6']; 
 // console.log(dadoSei);
 
-// simulo il tiro con Math.random
-// se Math.random genera un numero da 0 a 1, aggiuingendo 1 e * 10 lo fa da 1 a 10
-// lo useremo per scorrere l'array
 
 
 
@@ -20,10 +17,14 @@ const vai = prompt('Lancia un dado','Vai!') // comando per innescare la chain
 
 if (vai === 'Vai!') { // se l'utente ci da il comando
 
-// ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
-// se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
+// simulo il tiro con Math.random
+// se Math.random genera un numero da 0 a 1, aggiuingendo 1 e * 10 lo fa da 1 a 10
+// lo useremo per scorrere l'array
+
 let indiceTiro = Math.floor(Math.random() * 10 )
 
+// ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
+// se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
 if (indiceTiro > 6 ) { 
     indiceTiro = indiceTiro % 6;
     console.log(indiceTiro); // funziona!!!!!!!!
