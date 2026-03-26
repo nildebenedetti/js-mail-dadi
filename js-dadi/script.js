@@ -14,9 +14,10 @@ console.log(dadoSei);
 // se Math.random genera un numero da 0 a 1, aggiuingendo 1 e * 10 lo fa da 1 a 10
 // lo useremo per scorrere l'array
 
-let tiroRandom = Math.floor(Math.random() * 10 );
+let indiceTiro = Math.floor(Math.random() * 10 );
 console.log(tiroRandom);
 
+// ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
 
 
 
