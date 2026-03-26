@@ -20,7 +20,7 @@ let indiceTiroPlayer = Math.floor(Math.random() * 10 )  // simulo il tiro con Ma
         // lo useremo per scorrere l'array
 
 if (vai === 'Vai!') { 
-    do {// se l'utente ci da il comando, fai
+    //do {// se l'utente ci da il comando, fai
         // ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
         // se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
         if (indiceTiroPlayer > 5 ) { 
@@ -28,11 +28,11 @@ if (vai === 'Vai!') {
             // SCOMMENTA PER CHECK console.log(indiceTiro); // funziona!!!!!!!!
         }
 
-            tiroSortePlayer = dadoSei[indiceTiroPlayer]; //il tiro ha il valore che 
+            tiroSortePlayer = Number(dadoSei[indiceTiroPlayer]); //il tiro ha il valore che 
             // si trova all'indiceTiro nellárray del dado
-            console.log(`Il risultato è ${tiroSortePlayer}!`)
+            console.log(`Il risultato del giocatore è ${tiroSortePlayer}!`)
             lancioPlayer = true;
-    } while (lancioPlayer === false); // esci dal ciclo
+    // } while (lancioPlayer === false); // esci dal ciclo
 } 
 
 const ok = prompt('Ora tocca a cpu!','Ok!') // comando per innescare la chain
@@ -40,10 +40,9 @@ let lancioCpu = false; // aggiungo valore booleano per uscire dal loop
 let tiroSorteCpu = 0; // aggiungo variabile che mi serve poi in questo scope
 
 let indiceTiroCpu = Math.floor(Math.random() * 10 )  // simulo un nuovo tiro con Math.random
-      
 
 if (ok === 'Ok!') { 
-    do {// se l'utente ci da il comando, fai
+    // do {// se l'utente ci da il comando, fai
         // ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
         // se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
         if (indiceTiroCpu > 5 ) { 
@@ -51,18 +50,22 @@ if (ok === 'Ok!') {
             // SCOMMENTA PER CHECK console.log(indiceTiroDue); // funziona!!!!!!!!
         }
 
-            const tiroSorteCpu = dadoSei[indiceTiroCpu]; //il tiro ha il valore che 
+            tiroSorteCpu = Number(dadoSei[indiceTiroCpu]); //il tiro ha il valore che 
             // si trova all'indiceTiro nellárray del dado
-            console.log(`Il risultato è ${tiroSorteCpu}!`)
+            console.log(`Il risultato di cpu è ${tiroSorteCpu}!`)
             lancioCpu = true;
-    } while (lancioCpu === false); // esci dal ciclo
+   //  } while (lancioCpu === false); // esci dal ciclo
 } 
+console.log('player:',tiroSortePlayer, typeof(tiroSortePlayer))
+console.log('cpu:',tiroSorteCpu,typeof(tiroSorteCpu))
 
-if (tiroSortePlayer > tiroSorteCpu) {
-    console.log(`Sei il vincitore!`);
-} else if (tiroSorteCpu > tiroSortePlayer) {
-    console.log(`Ahimè...hai perso!`);
+
+
+if (tiroSorteCpu > tiroSortePlayer) {
+    console.log('Hai perso...');
+} else if (tiroSortePlayer > tiroSorteCpu) {
+    console.log('Hai vinto!');
 } else {
-    console.log('Un pareggio...');
-    
+    console.log('Un pareggio!');
 }
+
