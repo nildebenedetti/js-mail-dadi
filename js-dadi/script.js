@@ -14,11 +14,15 @@ const dadoSei = ['1', '2', '3', '4', '5', '6'];
 // se Math.random genera un numero da 0 a 1, aggiuingendo 1 e * 10 lo fa da 1 a 10
 // lo useremo per scorrere l'array
 
-let indiceTiro = Math.floor(Math.random() * 10 );
-console.log(indiceTiro);
+
+
+const vai = prompt('Lancia un dado','Vai!') // comando per innescare la chain
+
+if (vai === 'Vai!') { // se l'utente ci da il comando
 
 // ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
 // se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
+let indiceTiro = Math.floor(Math.random() * 10 )
 
 if (indiceTiro > 6 ) { 
     indiceTiro = indiceTiro % 6;
@@ -30,7 +34,7 @@ if (indiceTiro > 6 ) {
     console.log(`Il risultato è ${tiroSorte}!`)
 
 
-
+}
 
 // chiedo all'utente di lanciare il dado tramite prompt
 
