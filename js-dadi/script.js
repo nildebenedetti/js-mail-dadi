@@ -11,31 +11,45 @@ const dadoSei = ['1', '2', '3', '4', '5', '6'];
 // console.log(dadoSei);
 
 
-
-
 const vai = prompt('Lancia un dado','Vai!') // comando per innescare la chain
+lancioUtente = false; // aggiungo valore booleano per uscire dal loop
 
-if (vai === 'Vai!') { // se l'utente ci da il comando
+let indiceTiro = Math.floor(Math.random() * 10 )  // simulo il tiro con Math.random
+        // se Math.random genera un numero da 0 a 1, aggiuingendo 1 e * 10 lo fa da 1 a 10
+        // lo useremo per scorrere l'array
 
-// simulo il tiro con Math.random
-// se Math.random genera un numero da 0 a 1, aggiuingendo 1 e * 10 lo fa da 1 a 10
-// lo useremo per scorrere l'array
+if (vai === 'Vai!') { 
+    do {// se l'utente ci da il comando, fai
+        // ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
+        // se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
+        if (indiceTiro > 6 ) { 
+            indiceTiro = indiceTiro % 6;
+            console.log(indiceTiro); // funziona!!!!!!!!
+        }
 
-let indiceTiro = Math.floor(Math.random() * 10 )
+            const tiroSorte = dadoSei[indiceTiro]; //il tiro ha il valore che 
+            // si trova all'indiceTiro nellárray del dado
+            console.log(`Il risultato è ${tiroSorte}!`)
+            lancioUtente = true;
+    } while (lancioUtente === false); // esci dal ciclo
+} 
 
-// ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
-// se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
-if (indiceTiro > 6 ) { 
-    indiceTiro = indiceTiro % 6;
-    console.log(indiceTiro); // funziona!!!!!!!!
-}
+const ok = prompt('Ora tocca a cpu!','Ok!') // comando per innescare la chain
+lancioCpu = false; // aggiungo valore booleano per uscire dal loop
 
-    const tiroSorte = dadoSei[indiceTiro]; //il tiro ha il valore che 
-    // si trova all'indiceTiro nellárray del dado
-    console.log(`Il risultato è ${tiroSorte}!`)
+if (ok === 'Ok!') { 
+    do {// se l'utente ci da il comando, fai
+        // ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
+        // se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
+        if (indiceTiro > 6 ) { 
+            indiceTiro = indiceTiro % 6;
+            console.log(indiceTiro); // funziona!!!!!!!!
+        }
 
-
-}
-
-// chiedo all'utente di lanciare il dado tramite prompt
+            const tiroSorte = dadoSei[indiceTiro]; //il tiro ha il valore che 
+            // si trova all'indiceTiro nellárray del dado
+            console.log(`Il risultato è ${tiroSorte}!`)
+            lancioCpu = true;
+    } while (lancioCpu === false); // esci dal ciclo
+} 
 
