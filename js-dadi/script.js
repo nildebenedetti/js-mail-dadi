@@ -15,22 +15,20 @@ console.log(dadoSei);
 // lo useremo per scorrere l'array
 
 let indiceTiro = Math.floor(Math.random() * 10 );
-console.log(tiroRandom);
+console.log(indiceTiro);
 
 // ora devo rendere usare l'indice tiro per scorrere l'array e leggere il valore
+// se il valore e'maggiore di 6, bisogna usare il modulo di 6 per assegnare valore
+
+if (indiceTiro > 6 ) {
+    indiceTiro = indiceTiro % 6;
+    console.log(indiceTiro); // funziona!!!!!!!!
+    
+}
+
+// for (let i = 0; i < dadoSei.lenght; i++) // ripeti
 
 
 
 // chiedo all'utente di lanciare il dado tramite prompt
 
-// lo registro in const
-
-        // genero messaggio `` il tuo punteggio e'
-// chiedo allútente di passare turno alla cpu e registro in variabile computer
-        // genero messaggio ``il punteggio di cpu e'
-    // SE punteggio player > punteggio cpu
-        // mostra messaggio hai vinto
-    // SE punteggio cpu > playr
-         // mostra messaggio game over
-    // ALTRIMENTI messaggio `` e un pareggio
-    
