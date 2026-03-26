@@ -12,7 +12,8 @@ const dadoSei = ['1', '2', '3', '4', '5', '6'];
 
 
 const vai = prompt('Lancia un dado','Vai!') // comando per innescare la chain
-lancioPlayer = false; // aggiungo valore booleano per uscire dal loop
+let lancioPlayer = false; // aggiungo valore booleano per uscire dal loop
+let tiroSortePlayer = 0; // aggiungo variabile che mi serve poi in questo scope
 
 let indiceTiroPlayer = Math.floor(Math.random() * 10 )  // simulo il tiro con Math.random
         // se Math.random genera un numero da 0 a 1, aggiuingendo 1 e * 10 lo fa da 1 a 10
@@ -27,7 +28,7 @@ if (vai === 'Vai!') {
             // SCOMMENTA PER CHECK console.log(indiceTiro); // funziona!!!!!!!!
         }
 
-            const tiroSortePlayer = dadoSei[indiceTiroPlayer]; //il tiro ha il valore che 
+            tiroSortePlayer = dadoSei[indiceTiroPlayer]; //il tiro ha il valore che 
             // si trova all'indiceTiro nellárray del dado
             console.log(`Il risultato è ${tiroSortePlayer}!`)
             lancioPlayer = true;
@@ -35,7 +36,8 @@ if (vai === 'Vai!') {
 } 
 
 const ok = prompt('Ora tocca a cpu!','Ok!') // comando per innescare la chain
-lancioCpu = false; // aggiungo valore booleano per uscire dal loop
+let lancioCpu = false; // aggiungo valore booleano per uscire dal loop
+let tiroSorteCpu = 0; // aggiungo variabile che mi serve poi in questo scope
 
 let indiceTiroCpu = Math.floor(Math.random() * 10 )  // simulo un nuovo tiro con Math.random
       
@@ -56,4 +58,11 @@ if (ok === 'Ok!') {
     } while (lancioCpu === false); // esci dal ciclo
 } 
 
-// if ( tiroSortePlayer > tiroSorteCpu)
+if (tiroSortePlayer > tiroSorteCpu) {
+    console.log(`Sei il vincitore!`);
+} else if (tiroSorteCpu > tiroSortePlayer) {
+    console.log(`Ahimè...hai perso!`);
+} else {
+    console.log('Un pareggio...');
+    
+}
